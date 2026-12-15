@@ -27,6 +27,10 @@ Guild, characters (stats, skills, equipment, portraits), party, money, items, ma
 - The party starts in town, also if the DS save was made in the labyrinth.
 - Play time starts at 0, because the DS game does not save it.
 
+## Screenshot 
+
+![Screenshot of the converter](eo1hdconverter.png)
+
 ## Requirements
 
 Windows. The script needs Python 3 with Tkinter and no extra packages. To build the exe yourself, run `build_EO1HDConverter_v1.1.bat`; it installs PyInstaller.
