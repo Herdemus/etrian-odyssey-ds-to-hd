@@ -5,6 +5,7 @@ Turns a save of **Etrian Odyssey** (Nintendo DS) into a save for **Etrian Odysse
 > **Experimental.** The converted data has been compared with the original saves and I've run a test with my own save which seemed to work. Always back up your PC saves first.
 
 Only the first game is supported for now.
+> **Bug** Discovered a bug with the EO 1 conversion - I was reading a table wrong, this will be fixed next week. After 21/12/2026...
 
 ## Use
 
