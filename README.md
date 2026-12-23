@@ -1,4 +1,4 @@
-# Etrian Odyssey DS to HD
+# Etrian Odyssey DS to HD (and HD to DS)
 
 Converts saves of **Etrian Odyssey I, II and III** between the Nintendo DS games and the HD versions on PC (Steam), in both directions.
 
