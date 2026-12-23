@@ -1,43 +1,36 @@
 # Etrian Odyssey DS to HD
 
-Turns a save of **Etrian Odyssey** (Nintendo DS) into a save for **Etrian Odyssey HD** on PC (Steam).
+Converts saves of **Etrian Odyssey I, II and III** between the Nintendo DS games and the HD versions on PC (Steam), in both directions.
 
-> **Experimental.** The converted data has been compared with the original saves and I've run a test with my own save which seemed to work. Always back up your PC saves first.
-
-Only the first game is supported for now.
-> **Bug** Discovered a bug with the EO 1 conversion - I was reading a table wrong, this will be fixed next week. After 21/12/2026...
+> Converted DS saves of all three games load in the PC games. **PC to DS is experimental**    Always keep a copy of your saves.
 
 ## Use
 
-1. Run `EO1HDConverter_v1.1.exe` (see Releases), or `py EO1HDConverter_v1.1.py`.
-2. Click **Open DS save** and pick your `.sav` file. It is only read, never changed.
-3. Click **Convert and save**. The new file is called `EOHD_game01.bin`.
-4. Close the game and make a copy of your PC save folder: `%APPDATA%\SEGA\EOHD\Steam\<your number>`
-5. Put the new file in that folder. **It replaces the save with the same name.**
-6. Start the game and load the save. If Steam reports a cloud conflict, choose the file on this computer.
+Windows only. Download `EOHDConverter_v1.5.exe` from Releases, or run `py EOHDConverter_v1.5.py` (Python 3, no extra packages).
 
-## What is converted
+1. Click **Open save**, or drop a save on the window. The game is recognised by itself, and the file you open is only read.
+2. Read the report: what is converted and what is left out.
+3. Save the result:
+   - **DS to PC:** close the game, click **Put it in the PC game** and pick a slot. The save in that slot is backed up first. Or use **Save as file** and copy it yourself to `%APPDATA%\SEGA\EOHD\Steam\<your number>` (`EO2HD` or `EO3HD` for the other games).
+   - **PC to DS:** click **Save as DS save** and use the file in your emulator or flash cart.
 
-Guild, characters (stats, skills, equipment, portraits), party, money, items, materials, shop stock, item and monster lists, quests, story progress, and the maps of all floors with walls, icons and memos.
-
-## What is different on the PC
-
-- Memos have at most 16 characters there. Longer ones are shortened.
-- A map square holds one icon. If a memo is on top of an icon, the memo stays.
-- Some DS icons have no PC version and get the closest one.
-- The party starts in town, also if the DS save was made in the labyrinth.
-- Play time starts at 0, because the DS game does not save it.
+If Steam reports a cloud conflict, choose the file on this computer.
 
 ## Screenshot 
 
-![Screenshot of the converter](eo1hdconverter.png)
+![Screenshot of the converter](EtrianConverter.png)
 
-## Requirements
+## Good to know
 
-Windows. The script needs Python 3 with Tkinter and no extra packages. To build the exe yourself, run `build_EO1HDConverter_v1.1.bat`; it installs PyInstaller.
+- Converted: guild, characters, party, money, items, quests, story progress, and maps with icons and memos.
+- On the PC the party always starts in town. A suspended game (quick save) is not converted.
+- Some map icons have no exact match and get the closest one, or are left out.
+- EO1: long memos are shortened to 16 characters on the PC. The DS has 16 character places instead of 30, and no key item list or storage.
+- Damaged DS saves are refused.
+- Tested with US versions of the DS games.
 
 ## Credits
 
 Made by Herdemus. The encryption key of the PC saves was published by [EO-Bank](https://github.com/AdamMeloy/EO-Bank).
 
-Unofficial fan project, not connected to Atlus or SEGA. Etrian Odyssey is their trademark. No ROMs or game files are included; use your own copies of the games.
+Unofficial fan project, not connected to Atlus or SEGA. No ROMs or game files are included.
