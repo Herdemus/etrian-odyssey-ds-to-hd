@@ -2,7 +2,8 @@
 
 Converts saves of **Etrian Odyssey I, II and III** between the Nintendo DS games and the HD versions on PC (Steam), in both directions.
 
-> Converted DS saves of all three games load in the PC games. **PC to DS is experimental**    Always keep a copy of your saves.
+> Converted DS saves of all three games load in the PC games. **PC to DS is experimental**    
+Always keep a copy of your saves!
 
 ## Use
 
