@@ -1,25 +1,47 @@
-# Etrian Odyssey DS to HD (and HD to DS)
+Converts saves of Etrian Odyssey I, II and III between the DS games and the HD versions on PC, in both directions. These notes cover everything that changed since v1.5.
 
-Converts saves of **Etrian Odyssey I, II and III** between the Nintendo DS games and the HD versions on PC (Steam), in both directions.
+## Already converted a save with an older version? Please read
+**DS to PC:** you don't have to start over. Close the game, open the PC save in v1.9 and click **Repair this PC save**. Your progress is kept and the save is backed up first. It fixes:
+- **EO1 and EO2, converted with v1.5 or older:** Ariadne Threads and other shop items that could not be bought (thanks JHeel33), and EO1 key items that were in the normal bag. Key items you already sold do not come back.
+- **EO3, converted with v1.8 or older:** forge effects of weapons and armour that were in the wrong place or lost. For some forged gear in the storage, the save doesn't show whether it is wrong. Those items are left alone, and the report tells you how many there are.
 
-> Converted DS saves of all three games load in the PC games. **PC to DS is experimental**    
-Always keep a copy of your saves!
-
-## Use
-
-Windows only. Download `EOHDConverter_v1.5.exe` from Releases, or run `py EOHDConverter_v1.5.py` (Python 3, no extra packages).
-
-1. Click **Open save**, or drop a save on the window. The game is recognised by itself, and the file you open is only read.
-2. Read the report: what is converted and what is left out.
-3. Save the result:
-   - **DS to PC:** close the game, click **Put it in the PC game** and pick a slot. The save in that slot is backed up first. Or use **Save as file** and copy it yourself to `%APPDATA%\SEGA\EOHD\Steam\<your number>` (`EO2HD` or `EO3HD` for the other games).
-   - **PC to DS:** click **Save as DS save** and use the file in your emulator or flash cart.
-
-If Steam reports a cloud conflict, choose the file on this computer.
+**PC to DS:** if you made an EO2 or EO3 DS save with v1.8 or older, convert the PC save again.
 
 ## Screenshot 
 
 ![Screenshot of the converter](EtrianConverter.png)
+
+## Changes
+
+### v1.9
+- **EO3, both directions:** forge effects of weapons and armour are converted correctly.
+- **EO2, PC to DS:** items in the storage are no longer damaged.
+- **EO2 and EO3, DS to PC:** items in the storage get the right amounts.
+- **EO1, EO2 and EO3:** finished endings are carried over correctly.
+- **EO1 and EO2, DS to PC:** some leftover labyrinth and event data is reset, because the party starts in town.
+- **PC to DS:** the report also names characters whose portrait belongs to another class, which the DS can't show.
+- **Repair this PC save** now also works for EO3.
+
+### v1.8
+- **EO2, PC to DS:** a new DS save was refused by the DS game unless you wrote it over an existing one. New DS saves now get the version data and default options the games expect.
+- **PC to DS:** the party always starts in town.
+- **DS to PC:** you can choose from nine save slots instead of three.
+- The report tells you when symbols in names or memos become `?`, and when a portrait that only the PC has is replaced.
+
+### v1.7
+- New button **Repair this PC save**, for EO1 and EO2 saves converted with v1.5 or older.
+
+### v1.6
+- **EO1 and EO2, DS to PC:** Ariadne Threads and other unlocked shop items can be bought again.
+- **EO1:** key items go to the key item list instead of the normal bag, so you can't sell them by accident.
+
+## Good to know
+- The DS storage has 99 places for single items, while the PC version stacks them. The report tells you if something doesn't fit.
+- The New Game+ unlock is not stored in the save itself, so it doesn't come across.
+- The fixes since v1.5 were tested on save files, but not yet in the games themselves. PC to DS is still experimental. Keep a copy of your saves, and please report anything odd.
+
+## Download
+Windows only: download `EOHDConverter_v1.9.exe` from the latest release and run it. Or run `EOHDConverter_v1.9.py` from that same release with Python 3, no extra packages needed.
 
 ## Good to know
 
